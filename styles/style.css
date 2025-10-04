@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #1b1b1b;
+  --secondary-color: #096c4d;
+  --text-color: #fff;
+}
+
+@font-face {
+  font-family: "PP Mori";
+  src: url("../assets/fonts/PPMori-SemiBold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.bg-background {
+  background-color: var(--primary-color);
+}
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--text-color);
+  font-family: "PP Mori";
+
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
